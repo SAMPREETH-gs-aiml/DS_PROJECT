@@ -2,6 +2,8 @@
 
 An interactive, browser-based guide to data structures and algorithms. It uses plain HTML, CSS, and JavaScript—no build step or package installation required.
 
+This is a data structures project for 3rd semester.
+
 ## Run it in VS Code
 
 1. Open this folder in VS Code.
